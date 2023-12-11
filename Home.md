@@ -3,4 +3,4 @@
 Hello world :)
 
 ### Contact information:
-Info
+[Info](Contact)

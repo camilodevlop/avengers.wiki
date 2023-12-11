@@ -1,2 +1,2 @@
 ### [Home](Home)
-### [Info](Info)
+### [Contact](Contact)
